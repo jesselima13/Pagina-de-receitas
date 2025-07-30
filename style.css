@@ -1,3 +1,28 @@
+
+#root {
+    font-family: "Oswald", sans-serif;
+}
+
+
+
+
+body {
+    background-image: url(imagens/Página\ de\ receita.jpg);
+    background-size: cover;
+}
+
+#page {
+    width: 800px;
+    padding: 24px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 24px;
+    margin: auto;
+    box-sizing: border-box;
+
+}
+
+
+
 img {
     border-radius: 16px;
 }
