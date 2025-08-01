@@ -12,6 +12,7 @@
     line-height: 150%;
     color: #050505;
     text-align: justify;
+    margin-top: 50px;
 }
 
 
@@ -69,4 +70,13 @@ img {
 
 ul {
     padding-left: 22px;
+    margin-top: 10px;
+    
+}
+
+footer {
+    text-align: center;
+    vertical-align: middle;
+    padding-bottom: 48px;
+    margin-top: 40px;
 }
