@@ -1,8 +1,17 @@
 
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
 :root {
     font-family: "Oswald", sans-serif;
     line-height: 150%;
     color: #050505;
+    text-align: justify;
 }
 
 
@@ -11,6 +20,19 @@
 body {
     background-image: url(imagens/Página\ de\ receita.jpg);
     background-size: cover;
+}
+
+main {
+    padding: 24px;
+}
+
+section + section {
+    margin-top: 24px;
+}
+
+#About p + p {
+    margin-top: 12px;
+
 }
 
 h1 {
@@ -24,6 +46,8 @@ h2 {
 
 h1 , h2 {
     color: #573A37;
+    margin-bottom: 4px;
+    line-height: 150%;
 }
 
 
@@ -41,4 +65,8 @@ h1 , h2 {
 
 img {
     border-radius: 16px;
+}
+
+ul {
+    padding-left: 22px;
 }
